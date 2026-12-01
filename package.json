@@ -14,7 +14,8 @@
     "verify:agent": "node scripts/verify-agent-discovery.mjs",
     "verify:budget": "node scripts/verify-budget.mjs",
     "generate:rules": "python scripts/generate_rules_map.py",
-    "verify:rules": "python scripts/generate_rules_map.py --check"
+    "verify:rules": "python scripts/generate_rules_map.py --check",
+    "verify:fonts": "python scripts/check-font-coverage.py"
   },
   "devDependencies": {
     "@preact/preset-vite": "2.10.6",

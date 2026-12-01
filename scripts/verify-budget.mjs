@@ -14,7 +14,7 @@ const compressedLimits = [
   // still a single render-blocking document with no extra request.
   ['HTML', ['index.html'], 20 * 1024],
   ['JavaScript', ['assets', '.js'], 2 * 1024],
-  ['font', ['fonts', '.woff2'], 35 * 1024],
+  ['font', ['fonts', '.woff2'], 22 * 1024],
   ['critical path', ['index.html', 'assets', '.js', 'fonts', '.woff2'], 70 * 1024],
 ]
 
