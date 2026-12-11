@@ -57,6 +57,7 @@ export const RULE_PAGES = {
   c033: 'integrity/#c033',
   c034: 'maintainer-and-metadata/#c034',
   c035: 'integrity/#c035',
+  c036: 'integrity/#c036',
   d001: 'naming-and-dependency/#d001',
   d002: 'naming-and-dependency/#d002',
   d003: 'naming-and-dependency/#d003',

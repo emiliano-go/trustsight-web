@@ -73,14 +73,14 @@
       ]
     },
     "structural": {
-      "count_label": "35 rules",
-      "total": 35,
-      "range": "C001-C035",
+      "count_label": "36 rules",
+      "total": 36,
+      "range": "C001-C036",
       "categories": [
         [
           "Integrity and Verification",
           "integrity",
-          20
+          21
         ],
         [
           "Install and Persistence",
@@ -286,12 +286,12 @@
     }
   },
   "namespace_count": 13,
-  "total_rules": 322,
-  "version": "0.31.1",
+  "total_rules": 323,
+  "version": "0.32.0",
   "category_pages": 22,
   "tests": {
-    "count": 9909,
-    "files": 304
+    "count": 9948,
+    "files": 307
   },
   "seed": {
     "dependency_names": 224423,
